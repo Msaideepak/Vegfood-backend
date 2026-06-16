@@ -1,0 +1,90 @@
+{
+  "foods": [
+    {
+      "id": "1",
+      "name": "Paneer Butter Masala",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600",
+      "category": "North Indian",
+      "price": 220,
+      "rating": 4.8,
+      "description": "Creamy paneer curry",
+      "ingredients": [
+        "Paneer",
+        "Tomato",
+        "Butter",
+        "Cream"
+      ],
+      "recipe": [
+        "Prepare gravy",
+        "Add paneer",
+        "Cook 10 minutes",
+        "Serve hot"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Masala Dosa",
+      "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600",
+      "category": "South Indian",
+      "price": 120,
+      "rating": 4.7,
+      "description": "Crispy dosa with potato filling",
+      "ingredients": [
+        "Rice Batter",
+        "Potato",
+        "Onion"
+      ],
+      "recipe": [
+        "Make batter",
+        "Prepare masala",
+        "Cook dosa",
+        "Serve"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}{
+  "foods": [
+    {
+      "id": "1",
+      "name": "Paneer Butter Masala",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600",
+      "category": "North Indian",
+      "price": 220,
+      "rating": 4.8,
+      "description": "Creamy paneer curry",
+      "ingredients": [
+        "Paneer",
+        "Tomato",
+        "Butter",
+        "Cream"
+      ],
+      "recipe": [
+        "Prepare gravy",
+        "Add paneer",
+        "Cook 10 minutes",
+        "Serve hot"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Masala Dosa",
+      "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600",
+      "category": "South Indian",
+      "price": 120,
+      "rating": 4.7,
+      "description": "Crispy dosa with potato filling",
+      "ingredients": [
+        "Rice Batter",
+        "Potato",
+        "Onion"
+      ],
+      "recipe": [
+        "Make batter",
+        "Prepare masala",
+        "Cook dosa",
+        "Serve"
+      ]
+    }
+  ]
+}
